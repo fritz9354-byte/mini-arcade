@@ -7,7 +7,7 @@ A tiny handheld for the **ESP32-C3** with a built-in **72x40 OLED** and just **o
 
 ![status](https://img.shields.io/badge/board-ESP32--C3-blue)
 
-**Video (build, assembly and install):** https://youtu.be/24QBI_26wWc
+**Video (build, assembly and install):** https://youtu.be/6IRRasFZ4mE
 
 ## What it does
 
